@@ -1,12 +1,37 @@
-# React + Vite
+# 📌 Trackify – React Task Manager  
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Trackify is a simple and responsive **Task Manager App** built with **React.js**.  
+It allows users to **add, edit, delete, and mark tasks as complete**, with data stored locally for persistence.  
+The app also fetches some initial demo tasks from a **REST API** to simulate real-world usage.  
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Features  
+- ✅ Add new tasks  
+- ✏️ Edit existing tasks  
+- ❌ Delete tasks  
+- ✔️ Mark tasks as complete / incomplete  
+- 💾 Persistent data using **localStorage**  
+- 🌐 Fetch initial tasks from a **REST API (JSONPlaceholder)**  
+- 📱 Responsive design (works on desktop & mobile)  
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Technologies Used  
+- **React.js** – Frontend framework  
+- **JavaScript (ES6+)** – Logic & interactivity  
+- **HTML5** – Structure  
+- **CSS3** – Styling & responsive design  
+- **localStorage API** – Data persistence  
+- **REST API (JSONPlaceholder)** – Fetch initial demo tasks  
+- **Git & GitHub** – Version control & hosting  
+- **Vercel** – Deployment  
+
+---
+
+## 📂 Project Setup  
+
+### 1. Clone the repository  
+```bash
+git clone https://github.com/your-username/trackify.git
+cd trackify
